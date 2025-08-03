@@ -24,7 +24,7 @@ const Certificates = () => {
       >
         <div className="w-full max-w-[400px] h-[250px] sm:h-[300px]">
           <TiltedCard
-            imageSrc="image/internship.png"
+            imageSrc="image/cert4.png"
             altText="Internship Certificate"
             captionText="Internship Certificate"
             containerHeight="100%"
@@ -41,7 +41,7 @@ const Certificates = () => {
         </div>
         <div className="w-full max-w-[400px] h-[250px] sm:h-[300px]">
           <TiltedCard
-            imageSrc="image/Buildwithindia.png"
+            imageSrc="image/certi.jpeg"
             altText="Build With India"
             captionText="Build With India"
             containerHeight="100%"
@@ -58,7 +58,7 @@ const Certificates = () => {
         </div>
         <div className="w-full max-w-[400px] h-[250px] sm:h-[300px]">
           <TiltedCard
-            imageSrc="image/IIT delhi.jpg"
+            imageSrc="image/certi2.jpeg"
             altText="IIT delhi"
             captionText="IIT delhi"
             containerHeight="100%"
@@ -75,7 +75,7 @@ const Certificates = () => {
         </div>
         <div className="w-full max-w-[400px] h-[250px] sm:h-[300px]">
           <TiltedCard
-            imageSrc="image/AIIP.jpg"
+            imageSrc="image/certi3.jpeg"
             altText="AIIP"
             captionText="AIIP"
             containerHeight="100%"
