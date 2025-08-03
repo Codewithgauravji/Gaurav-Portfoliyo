@@ -8,7 +8,7 @@ gsap.registerPlugin(ScrollTrigger);
 const WorkSample = () => {
   const projects = [
     {
-      title: "TaskFlow Hub - Employee Task Management System",
+      title: "HTML Quiz Test",
       description:
         "Internal task management system with admin/employee roles, built with React and localStorage authentication.",
       techStack: [
@@ -19,10 +19,10 @@ const WorkSample = () => {
         "Context API",
         "Custom Hooks",
       ],
-      image: "image/EmployeeTask.png",
-      video: "video/TaskManager.mp4",
-      liveLink: "https://react-project-ten-mu.vercel.app",
-      githubLink: "https://github.com/alokishere/ReactProject",
+      image: "image/quiz.png",
+      video: "video/quiz.mp4",
+      liveLink: "https://html-quiz-test.netlify.app/",
+      githubLink: "https://github.com/Codewithgauravji/Html-Quiz",
     },
     {
       title: "Morden Web",
@@ -165,9 +165,9 @@ const WorkSample = () => {
       >
         Work showcase
         <div
-          style={{ height: "400px", position: "relative", overflow: "hidden" }}
+          style={{ height: "50px", position: "relative", overflow: "hidden" }}
         >
-          <ImageTrail
+          {/* <ImageTrail
             items={[
               "image/EmployeeTask.png",
               "image/Food Recipe.png",
@@ -179,7 +179,7 @@ const WorkSample = () => {
               // ...
             ]}
             variant={1}
-          />
+          /> */}
         </div>
       </h2>
 
