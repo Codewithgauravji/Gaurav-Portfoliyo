@@ -8,16 +8,14 @@ gsap.registerPlugin(ScrollTrigger);
 const WorkSample = () => {
   const projects = [
     {
-      title: "HTML Quiz Test",
+      title: "Interactive HTML Quiz App",
       description:
-        "Internal task management system with admin/employee roles, built with React and localStorage authentication.",
+        "A fun and engaging quiz platform to test HTML knowledge, featuring multiple-choice questions, instant scoring, and a responsive UI. Built with React, Tailwind CSS, and Context API for smooth state management and localStorage authentication.",
       techStack: [
-        "React",
-        "Tailwind CSS",
-        "React Router",
-        "LocalStorage API",
-        "Context API",
-        "Custom Hooks",
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "Java Script ",
       ],
       image: "image/quiz.png",
       video: "video/quiz.mp4",
@@ -25,40 +23,41 @@ const WorkSample = () => {
       githubLink: "https://github.com/Codewithgauravji/Html-Quiz",
     },
     {
-      title: "Morden Web",
+      title: "Virtual Assistant – Animated Landing Page",
       description:
-        "Modern animated landing page using HTML, SCSS, JS, and GSAP. Smooth scroll-based UI.",
-      techStack: ["HTML", "SCSS", "JavaScript", "GSAP"],
-      image: "image/Morden Portfolio ui.png",
-      video: "video/mordenPortfolio.mp4",
-      liveLink: "https://morden-web.vercel.app/",
-      githubLink: "https://github.com/alokishere/MordenWeb",
+        "A visually stunning and fully responsive landing page built with HTML, SCSS, JavaScript, and GSAP. Features smooth scroll animations, modern UI transitions, and an engaging interactive design for an immersive user experience.",
+      techStack: ["HTML", "SCSS", "JavaScript"],
+      image: "image/virtual.png",
+      video: "video/virtual.mp4",
+      liveLink: "https://virtualassistantt.netlify.app/",
+      githubLink: "https://github.com/Codewithgauravji/Virtual-Assistant",
     },
     {
-      title: "Shreya Pattar Brand Store",
+      title: "Yadav Health & Pharmacy Store",
       description:
-        "React-based personal brand store for Shreya Pattar with product showcase, framer-motion animations, GSAP, and login page.",
+        "A modern, fully responsive pharmacy and healthcare store website built with React, Tailwind CSS, Framer Motion, and GSAP. Features an interactive product showcase, smooth scroll-trigger animations, and a secure login page for seamless user experience.",
       techStack: [
-        "React",
-        "Tailwind",
-        "Framer Motion",
-        "GSAP",
+        "Html",
+        "Css",
+        "Php",
+        "Animation",
         "ScrollTrigger",
       ],
-      image: "image/ShreyaPattar.png",
-      video: "video/shreyaPattar.mp4",
-      liveLink: "https://shreya-pattar.vercel.app/",
-      githubLink: "https://github.com/alokishere/ShreyaPattar",
+      image: "image/medical.png",
+      video: "video/medical.mp4",
+      liveLink: "http://localhost/yadav-medical/index.php",
+      githubLink: "https://github.com/Codewithgauravji/Yadav-medical-store",
     },
+
     {
-      title: "GitHub AC Fetcher",
+      title: "ShopSphere – Animated E-Commerce UI",
       description:
-        "GitHub profile viewer using GitHub API with light/dark mode toggle. Built using HTML, Tailwind CSS, and JavaScript.",
-      techStack: ["HTML", "Tailwind", "JavaScript", "GitHub API"],
-      image: "image/Github-ac-fetcher.png",
-      video: "video/github.mp4",
-      liveLink: "https://github-ac-fetcher.vercel.app/",
-      githubLink: "https://github.com/alokishere/GitHub-Profile-fetcher",
+        "Modern and responsive e-commerce platform featuring animated product cards, smooth page transitions, and a clean UI. Built with React, Tailwind CSS, and Framer Motion for a visually engaging shopping experience.",
+      techStack: ["React", "Tailwind CSS", "Framer Motion", "GSAP"],
+      image: "image/shop.png",
+      video: "video/shop.mp4",
+      liveLink: "https://shopnow-gauravyadav.netlify.app/",
+      githubLink: "https://github.com/Codewithgauravji/E-commerce",
     },
     {
       title: "Productivity Dashboard",
@@ -188,9 +187,8 @@ const WorkSample = () => {
           <div
             key={index}
             ref={el => (cardRefs.current[index] = el)}
-            className={`flex flex-col lg:flex-row gap-8 items-center ${
-              index % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"
-            }`}
+            className={`flex flex-col lg:flex-row gap-8 items-center ${index % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"
+              }`}
           >
             {/* Image/Video Container (Left) */}
             <div
