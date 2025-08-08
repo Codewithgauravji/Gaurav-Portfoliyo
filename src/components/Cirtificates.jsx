@@ -25,8 +25,8 @@ const Certificates = () => {
         <div className="w-full max-w-[400px] h-[250px] sm:h-[300px]">
           <TiltedCard
             imageSrc="image/cert4.png"
-            altText="Internship Certificate"
-            captionText="Internship Certificate"
+            altText="Quiz Competition"
+            captionText="Quiz Competition"
             containerHeight="100%"
             containerWidth="100%"
             imageHeight="100%"
@@ -42,8 +42,8 @@ const Certificates = () => {
         <div className="w-full max-w-[400px] h-[250px] sm:h-[300px]">
           <TiltedCard
             imageSrc="image/certi.jpeg"
-            altText="Build With India"
-            captionText="Build With India"
+            altText="Training Competition"
+            captionText="Training Competition"
             containerHeight="100%"
             containerWidth="100%"
             imageHeight="100%"
@@ -59,8 +59,8 @@ const Certificates = () => {
         <div className="w-full max-w-[400px] h-[250px] sm:h-[300px]">
           <TiltedCard
             imageSrc="image/certi2.jpeg"
-            altText="IIT delhi"
-            captionText="IIT delhi"
+            altText="Training Competition"
+            captionText="Training Competition"
             containerHeight="100%"
             containerWidth="100%"
             imageHeight="100%"
@@ -76,8 +76,8 @@ const Certificates = () => {
         <div className="w-full max-w-[400px] h-[250px] sm:h-[300px]">
           <TiltedCard
             imageSrc="image/certi3.jpeg"
-            altText="AIIP"
-            captionText="AIIP"
+            altText="Training Certificate"
+            captionText="Training Certificate"
             containerHeight="100%"
             containerWidth="100%"
             imageHeight="100%"

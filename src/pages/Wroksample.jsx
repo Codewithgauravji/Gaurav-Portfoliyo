@@ -59,36 +59,36 @@ const WorkSample = () => {
       liveLink: "https://shopnow-gauravyadav.netlify.app/",
       githubLink: "https://github.com/Codewithgauravji/E-commerce",
     },
-    {
-      title: "Productivity Dashboard",
-      description:
-        "Multi-feature dashboard including weather, todo list, quotes, themes, and clock. Uses multiple APIs and SCSS.",
-      techStack: ["HTML", "SCSS", "JavaScript", "APIs"],
-      image: "image/Productivity DashBord.png",
-      video: "video/Dashboard.mp4",
-      liveLink: "https://poductivity-dashboard.vercel.app/",
-      githubLink: "https://github.com/alokishere/Poductivity-dashboard",
-    },
-    {
-      title: "Food Recipe App",
-      description:
-        "React app for managing recipes with CRUD functionality. Add, view, update, and delete recipes. Login system coming soon.",
-      techStack: ["React", "Tailwind", "SCSS", "JavaScript", "localStorage"],
-      image: "image/Food Recipe.png",
-      video: "video/Foodapp.mp4",
-      liveLink: "https://food-recipe-one-beta.vercel.app/",
-      githubLink: "https://github.com/alokishere/Food-Recipe",
-    },
-    {
-      title: "ProductMart",
-      description:
-        "React-based eCommerce web app with category filters, product detail page, and dynamic product data from backend API.",
-      techStack: ["React", "Tailwind", "API", "Axios", "React Router"],
-      image: "image/ProductMart.png",
-      video: "video/productmart.mp4",
-      liveLink: "https://productmart.netlify.app/",
-      githubLink: "https://github.com/alokishere/productmart",
-    },
+    // {
+    //   title: "Productivity Dashboard",
+    //   description:
+    //     "Multi-feature dashboard including weather, todo list, quotes, themes, and clock. Uses multiple APIs and SCSS.",
+    //   techStack: ["HTML", "SCSS", "JavaScript", "APIs"],
+    //   image: "image/Productivity DashBord.png",
+    //   video: "video/Dashboard.mp4",
+    //   liveLink: "https://poductivity-dashboard.vercel.app/",
+    //   githubLink: "https://github.com/alokishere/Poductivity-dashboard",
+    // },
+    // {
+    //   title: "Food Recipe App",
+    //   description:
+    //     "React app for managing recipes with CRUD functionality. Add, view, update, and delete recipes. Login system coming soon.",
+    //   techStack: ["React", "Tailwind", "SCSS", "JavaScript", "localStorage"],
+    //   image: "image/Food Recipe.png",
+    //   video: "video/Foodapp.mp4",
+    //   liveLink: "https://food-recipe-one-beta.vercel.app/",
+    //   githubLink: "https://github.com/alokishere/Food-Recipe",
+    // },
+    // {
+    //   title: "ProductMart",
+    //   description:
+    //     "React-based eCommerce web app with category filters, product detail page, and dynamic product data from backend API.",
+    //   techStack: ["React", "Tailwind", "API", "Axios", "React Router"],
+    //   image: "image/ProductMart.png",
+    //   video: "video/productmart.mp4",
+    //   liveLink: "https://productmart.netlify.app/",
+    //   githubLink: "https://github.com/alokishere/productmart",
+    // },
   ];
 
   const videoRefs = useRef([]);
